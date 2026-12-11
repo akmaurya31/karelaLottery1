@@ -1,0 +1,37 @@
+[02-Nov-2026 16:53:58 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home2/sa1793d8/public_html/Home/LotteryTicket.php:8
+Stack trace:
+#0 /home2/sa1793d8/public_html/Home/LotteryTicket.php(8): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'kerala')
+#1 {main}
+  thrown in /home2/sa1793d8/public_html/Home/LotteryTicket.php on line 8
+[03-Nov-2026 03:58:35 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home2/sa1793d8/public_html/Home/LotteryTicket.php:8
+Stack trace:
+#0 /home2/sa1793d8/public_html/Home/LotteryTicket.php(8): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'kerala')
+#1 {main}
+  thrown in /home2/sa1793d8/public_html/Home/LotteryTicket.php on line 8
+[03-Nov-2026 03:58:58 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home2/sa1793d8/public_html/Home/LotteryTicket.php:8
+Stack trace:
+#0 /home2/sa1793d8/public_html/Home/LotteryTicket.php(8): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'kerala')
+#1 {main}
+  thrown in /home2/sa1793d8/public_html/Home/LotteryTicket.php on line 8
+[03-Nov-2026 03:59:38 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Access denied for user 'root'@'localhost' (using password: YES) in /home2/sa1793d8/public_html/Home/LotteryTicket.php:8
+Stack trace:
+#0 /home2/sa1793d8/public_html/Home/LotteryTicket.php(8): mysqli->__construct('localhost', 'root', Object(SensitiveParameterValue), 'kerala')
+#1 {main}
+  thrown in /home2/sa1793d8/public_html/Home/LotteryTicket.php on line 8
+[03-Nov-2026 04:27:01 UTC] PHP Warning:  Undefined array key "ticket_no" in /home2/sa1793d8/public_html/Home/TrackOrder.php on line 8
+[03-Nov-2026 04:27:01 UTC] PHP Warning:  Undefined array key "mobile" in /home2/sa1793d8/public_html/Home/TrackOrder.php on line 9
+[19-Nov-2026 11:07:33 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Data too long for column 'ticket' at row 1 in /home2/sa1793d8/public_html/Home/LotteryTicket.php:38
+Stack trace:
+#0 /home2/sa1793d8/public_html/Home/LotteryTicket.php(38): mysqli_stmt->execute()
+#1 {main}
+  thrown in /home2/sa1793d8/public_html/Home/LotteryTicket.php on line 38
+[19-Nov-2026 11:07:38 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Data too long for column 'ticket' at row 1 in /home2/sa1793d8/public_html/Home/LotteryTicket.php:38
+Stack trace:
+#0 /home2/sa1793d8/public_html/Home/LotteryTicket.php(38): mysqli_stmt->execute()
+#1 {main}
+  thrown in /home2/sa1793d8/public_html/Home/LotteryTicket.php on line 38
+[19-Nov-2026 11:07:50 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Data too long for column 'ticket' at row 1 in /home2/sa1793d8/public_html/Home/LotteryTicket.php:38
+Stack trace:
+#0 /home2/sa1793d8/public_html/Home/LotteryTicket.php(38): mysqli_stmt->execute()
+#1 {main}
+  thrown in /home2/sa1793d8/public_html/Home/LotteryTicket.php on line 38
